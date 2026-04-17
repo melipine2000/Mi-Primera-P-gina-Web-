@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  background-color: #ff7f50;
+  color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px auto;
+  width: 80%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+button {
+  background-color: #ff7f50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #ff5722;
+}
+
+.hidden {
+  display: none;
+}
+
+ul {
+  text-align: left;
+}
+
+.progress {
+  width: 80%;
+  background: #ddd;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 20px;
+  background: #ff7f50;
+  border-radius: 10px;
+  transition: width 0.5s;
+}
